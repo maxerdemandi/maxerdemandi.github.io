@@ -288,19 +288,6 @@
   .post .line { color: var(--muted); font-size: 15px; }
   .post time { color: var(--faint); font-size: 14px; }
   @media (max-width: 600px) { .post { grid-template-columns: 1fr; } }
-  
-  /* ---------- Life lately ---------- */
-  .life-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .life-grid figure { margin: 0; }
-  .photo {
-    aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden;
-    background: var(--chip); border: 1px solid var(--rule);
-    display: flex; align-items: center; justify-content: center; color: var(--faint); font-size: 13px;
-  }
-  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .life-grid figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.4; }
-  @media (max-width: 700px) { .life-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 440px) { .life-grid { grid-template-columns: 1fr; } }
 
   footer { color: var(--faint); font-size: 14px; text-align: center; padding: 56px 0 40px; }
 </style>
@@ -328,7 +315,6 @@
       <a href="#funding">Funding &amp; Awards</a>
       <a href="#writing">Writing</a>
       <a href="#news">News</a>
-      <a href="#life">Life Lately</a>
     </nav>
     <div class="bar-tools">
       <button class="icon-btn theme-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark mode">
@@ -950,25 +936,6 @@
     <div class="news-item"><time datetime="2025-05-12">May 12, 2025</time><div>I received the 2025 <a href="https://communication.umd.edu/news/comm-department-2025-award-winners" target="_blank" rel="noopener">Charles Richardson Award</a>, which recognizes the most outstanding Ph.D. student in the Department of Communication.</div></div>
     <div class="news-item"><time datetime="2025-01-15">Jan 15, 2025</time><div>SAGE's Media, Communication &amp; Cultural Studies series interviewed me about <a href="https://sk.sagepub.com/video/exploring-the-ties-between-entertainment-media-enjoyment-conspiracy-belief" target="_blank" rel="noopener">my research</a> on entertainment media enjoyment and conspiracy belief.</div></div>
     <div class="news-item"><time datetime="2022-12-30">Dec 30, 2022</time><div>I was interviewed for <a href="https://americanhomefront.wunc.org/news/2022-12-30/policymakers-say-addressing-extremism-among-veterans-is-a-delicate-challenge" target="_blank" rel="noopener">NPR's American Homefront Project</a>.</div></div>
-  </section>
-
-  <!-- =====================================================================
-       LIFE LATELY
-       Put photos in images/life/ and update the src and caption of each
-       figure. Landscape photos about 1200x900 work best. Remove figures you
-       don't need; the grid adjusts.
-       ===================================================================== -->
-  <section id="life">
-    <h2 class="section-title">Life Lately</h2>
-    <p class="lead">A few recent people, places, and moments.</p>
-    <div class="life-grid">
-      <figure><div class="photo"><img src="images/life/01.jpg" alt="" loading="lazy" onerror="this.parentNode.textContent='Add images/life/01.jpg'"></div><figcaption>Caption for photo one.</figcaption></figure>
-      <figure><div class="photo"><img src="images/life/02.jpg" alt="" loading="lazy" onerror="this.parentNode.textContent='Add images/life/02.jpg'"></div><figcaption>Caption for photo two.</figcaption></figure>
-      <figure><div class="photo"><img src="images/life/03.jpg" alt="" loading="lazy" onerror="this.parentNode.textContent='Add images/life/03.jpg'"></div><figcaption>Caption for photo three.</figcaption></figure>
-      <figure><div class="photo"><img src="images/life/04.jpg" alt="" loading="lazy" onerror="this.parentNode.textContent='Add images/life/04.jpg'"></div><figcaption>Caption for photo four.</figcaption></figure>
-      <figure><div class="photo"><img src="images/life/05.jpg" alt="" loading="lazy" onerror="this.parentNode.textContent='Add images/life/05.jpg'"></div><figcaption>Caption for photo five.</figcaption></figure>
-      <figure><div class="photo"><img src="images/life/06.jpg" alt="" loading="lazy" onerror="this.parentNode.textContent='Add images/life/06.jpg'"></div><figcaption>Caption for photo six.</figcaption></figure>
-    </div>
   </section>
 
 </main>
